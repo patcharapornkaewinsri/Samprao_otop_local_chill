@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0e8a9e;
+}
+
+.header {
+    background: #0b7c8c;
+    color: #fff;
+    padding: 15px;
+    font-size: 22px;
+}
+
+.detail-box {
+    background: #fff;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.product-img img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 12px;
+}
+
+.price {
+    font-size: 22px;
+    color: #43228f;
+    margin-top: 10px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #0b7c8c;
+}
